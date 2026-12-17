@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -18,10 +18,40 @@ const navLinks = [
 export default function Header() {
     const pathname = usePathname();
     const [open, setOpen] = useState(false);
+    const [hidden, setHidden] = useState(false);
+    const lastScrollY = useRef(0);
+
+    useEffect(() => {
+        lastScrollY.current = window.scrollY;
+
+        const handleScroll = () => {
+            const currentY = window.scrollY;
+            const delta = currentY - lastScrollY.current;
+
+            if (Math.abs(delta) < 8) return;
+
+            if (currentY <= 80 || open) {
+                setHidden(false);
+            } else if (delta > 0) {
+                setHidden(true);
+            } else {
+                setHidden(false);
+            }
+
+            lastScrollY.current = currentY;
+        };
+
+        window.addEventListener("scroll", handleScroll, { passive: true });
+        return () => window.removeEventListener("scroll", handleScroll);
+    }, [open]);
 
     return (
-        <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4">
-            <nav className="glass-header mx-auto flex max-w-6xl items-center justify-between rounded-full mt-5 px-4 py-2.5 md:px-6">
+        <header
+            className={`fixed inset-x-0 top-0 z-50 px-4 pt-4 transition-transform duration-300 ease-out ${
+                hidden && !open ? "-translate-y-full pointer-events-none" : "translate-y-0"
+            }`}
+        >
+            <nav className="glass-header container mx-auto flex items-center justify-between rounded-full mt-5 px-4 py-2.5 md:px-6">
                 {/* Logo */}
                 <Link href="/" className="flex items-center gap-2.5">
                     <Image

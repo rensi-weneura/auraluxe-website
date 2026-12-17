@@ -17,7 +17,7 @@ export default function HeroSection() {
 
         <div className="hero-overlay" aria-hidden="true" />
 
-        <div className="hero-content">
+        <div className="hero-content container mx-auto px-4">
           <div className="hero-heading-group">
             <p className="hero-eyebrow">
               <span className="hero-eyebrow-dot" aria-hidden="true" />

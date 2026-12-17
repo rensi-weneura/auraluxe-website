@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  allowedDevOrigins: ["192.168.1.44"],
+
   cacheComponents: true,
   partialPrefetching: true,
   reactCompiler: true,

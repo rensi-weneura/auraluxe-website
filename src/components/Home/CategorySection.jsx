@@ -22,8 +22,8 @@ const categories = [
 
 export default function CategorySection() {
     return (
-        <section className="section-light category-section" aria-labelledby="category-heading">
-            <div className="mx-auto max-w-6xl">
+        <section className="section-light category-section pt-50" aria-labelledby="category-heading">
+            <div className="container mx-auto px-4">
                 <p className="category-eyebrow">Shop by room</p>
                 <h2 id="category-heading" className="sr-only">
                     Shop by category
