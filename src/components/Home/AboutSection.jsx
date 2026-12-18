@@ -66,28 +66,6 @@ export default function AboutSection() {
               />
             </div>
           </div>
-
-          {/* Mobile / tablet paired images */}
-          <div className="grid grid-cols-2 gap-4 lg:hidden">
-            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border bg-surface">
-              <Image
-                src={leftImg}
-                alt="Curated living space by AURA"
-                fill
-                sizes="45vw"
-                className="object-cover"
-              />
-            </div>
-            <div className="relative mt-6 aspect-[4/5] w-full overflow-hidden rounded-2xl border border-border bg-surface">
-              <Image
-                src={rightImg}
-                alt="Minimalist dining interior by AURA"
-                fill
-                sizes="45vw"
-                className="object-cover"
-              />
-            </div>
-          </div>
         </div>
       </div>
     </section>

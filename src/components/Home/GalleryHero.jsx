@@ -125,19 +125,20 @@ export default function GalleryHero() {
                 </h2>
 
 
-                <div ref={rowRef} className="gallery-row">
+                <div
+                    ref={rowRef}
+                    className="gallery-row mx-auto grid max-w-xl grid-cols-2 justify-items-center gap-6 md:flex md:max-w-none md:flex-nowrap md:justify-center md:gap-3 lg:gap-5"
+                >
                     {images.map((item, i) => {
                         const off = i - mid;
-                        const centerWeight = 1 - Math.abs(off) / (mid || 1);
 
                         return (
                             <div
                                 key={item.caption}
-                                className="gallery-slot"
+                                className={`gallery-slot ${i === 2 ? "col-span-2 md:col-span-1" : ""}`}
                                 style={{
                                     "--off": off,
                                     "--abs-off": Math.abs(off),
-                                    // The centre card sits on top while the cards are grouped
                                     zIndex: Math.round(10 - Math.abs(off)),
                                 }}
                             >
@@ -157,10 +158,6 @@ export default function GalleryHero() {
                             </div>
                         );
                     })}
-
-
-
-
                 </div>
                 <Link
                     href="/products"

@@ -67,9 +67,9 @@ export default function NewArrivalsSection() {
         </div>
 
         {/* 4-column row (1 col mobile, 2 col tablet, 4 col desktop) */}
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {arrivals.map((item) => (
-            <Link key={item.title} href={item.href} className="group block">
+            <Link key={item.title} href="/Productdetails" className="group block">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-surface transition-all duration-300 group-hover:-translate-y-1">
                 <Image
                   src={item.image}

@@ -33,8 +33,6 @@ export default function Footer() {
                             <Image
                                 src={Footerlogo}
                                 alt="AURA logo"
-                                width={44}
-                                height={44}
                                 className="footer-logo-img"
                             />
                         </Link>

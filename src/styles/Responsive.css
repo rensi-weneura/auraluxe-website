@@ -1,0 +1,200 @@
+/* ---------- Responsive breakpoints ---------- */
+
+@media (max-width: 640px) {
+
+    /* Gallery hero */
+    .gallery-hero {
+        --g-card-w: 42vw;
+        --g-gap: 30px;
+    }
+
+    .header-logo {
+        width: 45%;
+    }
+
+    .product-details-img {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+@media (max-width: 1023px) {
+
+    /* About pillars */
+    .pillar-cross {
+        display: none;
+    }
+}
+
+@media (min-width: 640px) {
+
+    /* Footer */
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    /* Best sellers */
+    .best-header {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+
+    .best-swiper:not(.swiper-initialized) .best-slide {
+        width: calc((100% - 28.8px) / 2.2);
+    }
+
+    /* Gallery page */
+    .gallery-masonry {
+        columns: 2;
+    }
+
+    /* Contact page */
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Products grid */
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+
+    /* Gallery hero */
+    .gallery-slot {
+        flex: 0 0 auto;
+        translate:
+            calc((1 - var(--p)) * var(--off) * (-1 * (var(--g-card-w) + var(--g-gap)) + clamp(36px, 5vw, 72px)) + var(--exit) * var(--off) * 18px) calc(var(--abs-off, 0) * (10px + var(--p) * 20px) - var(--exit) * var(--abs-off, 0) * 12px);
+        scale: calc(1 - (1 - var(--p)) * var(--abs-off, 0) * 0.03);
+        will-change: translate, scale;
+    }
+
+    /* Footer */
+    .footer-top {
+        grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+        gap: 3rem;
+    }
+
+    /* Product details */
+    .product-details-gallery {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .product-details-thumbs {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 88px;
+        height: 600px;
+        flex-shrink: 0;
+    }
+
+    .product-details-thumb {
+        flex: 1;
+        aspect-ratio: auto;
+    }
+
+    .product-details-img {
+        width: 600px;
+        height: 600px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    /* Category section */
+    .category-strip {
+        justify-content: space-between;
+        overflow: visible;
+    }
+
+    /* Best sellers */
+    .best-swiper:not(.swiper-initialized) .best-slide {
+        width: calc((100% - 55.2px) / 3.3);
+    }
+
+    /* About pillars */
+    .pillars-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .pillar-1 {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .pillar-2 {
+        grid-column: 4;
+        grid-row: 1;
+    }
+
+    .pillar-3 {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .pillar-4 {
+        grid-column: 3;
+        grid-row: 2;
+    }
+
+    /* Gallery page */
+    .gallery-masonry {
+        columns: 3;
+        column-gap: 1.75rem;
+    }
+
+    .gallery-masonry-item {
+        margin-bottom: 1.75rem;
+    }
+
+    /* Contact page */
+    .contact-float {
+        position: absolute;
+        display: block;
+        overflow: hidden;
+        border-radius: 1rem;
+        border: 1px solid var(--color-border);
+        background: var(--color-surface);
+        box-shadow: 0 18px 40px rgba(59, 42, 30, 0.12);
+    }
+
+    .contact-float--left {
+        top: -1rem;
+        left: -7rem;
+        width: 11.5rem;
+        aspect-ratio: 4 / 5;
+        transform: rotate(-10deg);
+    }
+
+    .contact-float--right {
+        top: 1.5rem;
+        right: -6rem;
+        width: 9.5rem;
+        aspect-ratio: 1 / 1;
+        transform: rotate(9deg);
+    }
+
+    /* Products grid */
+    .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* Product details */
+    .product-details-grid {
+        flex-direction: row;
+        gap: 4rem;
+    }
+}
+
+@media (min-width: 1280px) {
+
+    /* Best sellers */
+    .best-swiper:not(.swiper-initialized) .best-slide {
+        width: calc((100% - 72px) / 4);
+    }
+}

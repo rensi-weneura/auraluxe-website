@@ -40,10 +40,10 @@ export default function CtaSection() {
 
           </div>
 
-          {/* Desktop overlapping collage */}
-          <div className="relative mt-10 hidden h-[420px] lg:block">
+          {/* Overlapping collage */}
+          <div className="relative mt-8 h-[190px] sm:mt-10 sm:h-[280px] lg:h-[420px]">
             {/* Far-left top small */}
-            <div className="absolute top-0 left-[2%] aspect-square w-[11%] overflow-hidden rounded-xl bg-surface shadow-lg">
+            <div className="absolute top-0 left-[2%] aspect-square w-[11%] overflow-hidden rounded-lg bg-surface shadow-lg lg:rounded-xl">
               <Image
                 src={img1}
                 alt="Modular living room accent"
@@ -98,7 +98,7 @@ export default function CtaSection() {
             </div>
 
             {/* Far-right upper */}
-            <div className="absolute -top-24 right-[1%] aspect-[4/5] w-[18%] overflow-hidden rounded-xl bg-surface shadow-lg">
+            <div className="absolute -top-6 right-[1%] aspect-[4/5] w-[18%] overflow-hidden rounded-lg bg-surface shadow-lg sm:-top-14 lg:-top-24 lg:rounded-xl">
               <Image
                 src={img5}
                 alt="Contemporary kitchen interior"
@@ -118,25 +118,6 @@ export default function CtaSection() {
                 className="object-cover"
               />
             </div>
-          </div>
-
-          {/* Mobile / tablet collage grid */}
-          <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:hidden">
-            {[img1, img3, img2, img4, img6, img5].map((src, index) => (
-              <div
-                key={index}
-                className={`relative aspect-[4/5] overflow-hidden rounded-xl bg-surface ${index % 2 === 1 ? "mt-4" : ""
-                  }`}
-              >
-                <Image
-                  src={src}
-                  alt="Aura modular interior"
-                  fill
-                  sizes="(min-width: 640px) 30vw, 45vw"
-                  className="object-cover"
-                />
-              </div>
-            ))}
           </div>
 
           <div className="mt-7 flex flex-wrap items-center justify-center gap-4">

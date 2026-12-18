@@ -41,7 +41,7 @@ const pillars = [
 
 export default function PillarsSection() {
     return (
-        <section className="section-light pillars" aria-labelledby="pillars-heading">
+        <section className="section-light pillars pb-50" aria-labelledby="pillars-heading">
             <div className="pillars-inner">
                 <p className="pillars-eyebrow">About AURA</p>
                 <h2 id="pillars-heading" className="pillars-heading">

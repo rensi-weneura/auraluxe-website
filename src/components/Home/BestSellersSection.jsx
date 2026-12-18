@@ -90,7 +90,7 @@ export default function BestSellersSection() {
           >
             {bestSellers.map((item) => (
               <SwiperSlide key={item.title} className="best-slide">
-                <Link href={item.href} className="best-card">
+                <Link href="/Productdetails" className="best-card">
                   <div className="best-card-media">
                     <Image
                       src={item.image}

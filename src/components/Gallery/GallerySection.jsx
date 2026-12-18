@@ -5,11 +5,11 @@ import gallery3 from "../../image/gallery3.jpg";
 import gallery4 from "../../image/gellry4.jpg";
 import gallery5 from "../../image/gallery5.jpg";
 import livingRoom from "../../image/living-room.webp";
-import decor from "../../image/decor.jpg";
+import decor from "../../image/contact1.jpg";
 import bedroom from "../../image/bedroom.jpg";
 import furnishing from "../../image/furnishing.jpg";
-import dining from "../../image/dining.jpg";
-import tableware from "../../image/tableware.jpg";
+import dining from "../../image/contact2.jpg";
+import tableware from "../../image/contactusbg.jpg";
 import kitchen from "../../image/kitchen.jpg";
 
 const galleryItems = [

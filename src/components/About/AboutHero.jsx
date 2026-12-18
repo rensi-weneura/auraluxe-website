@@ -3,7 +3,7 @@ import heroImg from "../../image/aboutusbg.png";
 
 export default function AboutHero() {
   return (
-    <section className="section-light about-hero" aria-labelledby="about-story-heading">
+    <section className="section-light about-hero pb-50" aria-labelledby="about-story-heading">
       <div className="container mx-auto px-4">
         <h1 id="about-story-heading" className="about-hero-title">
           A home should feel calm.
